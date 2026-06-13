@@ -1,0 +1,4 @@
+build/
+bf.out
+compile_commands.json
+test.bf
