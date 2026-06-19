@@ -1,7 +1,4 @@
 #include "all.h"
-#include "ivec.h"
-#include "node_vec.h"
-#include <stdint.h>
 #include <stdlib.h>
 
 static inline lex_tok_e peek(parser_t *p) {
