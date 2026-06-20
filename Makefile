@@ -1,5 +1,5 @@
 CFLAGS := -Isrc -MMD -MP -Wall -Wextra
-LDFLAGS := 
+LDFLAGS := -Wall -Wextra
 
 TARGET = build/bfc
 
